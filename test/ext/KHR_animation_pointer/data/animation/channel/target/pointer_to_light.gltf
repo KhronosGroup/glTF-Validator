@@ -1,0 +1,78 @@
+{
+    "asset": {
+        "version": "2.0"
+    },
+    "extensionsUsed": [
+        "KHR_animation_pointer",
+        "KHR_lights_punctual"
+    ],
+    "extensions": {
+        "KHR_lights_punctual": {
+            "lights": [
+                {
+                    "range": 5.0,
+                    "type": "point"
+                }
+            ]
+        }
+    },
+    "accessors": [
+        {
+            "count": 2,
+            "type": "SCALAR",
+            "componentType": 5126,
+            "min": [ 0 ],
+            "max": [ 1 ]
+        },
+        {
+            "count": 2,
+            "type": "SCALAR",
+            "componentType": 5126
+        }
+    ],
+    "animations": [
+        {
+            "channels": [
+                {
+                    "target": {
+                        "path": "pointer",
+                        "extensions": {
+                            "KHR_animation_pointer": {
+                                "pointer": "/extensions/KHR_lights_punctual/lights/0/intensity"
+                            }
+                        }
+                    },
+                    "sampler": 0
+                },
+                {
+                    "target": {
+                        "path": "pointer",
+                        "extensions": {
+                            "KHR_animation_pointer": {
+                                "pointer": "/extensions/KHR_lights_punctual/lights/0/nonexistentProperty"
+                            }
+                        }
+                    },
+                    "sampler": 0
+                }
+            ],
+            "samplers": [
+                {
+                    "input": 0,
+                    "output": 1
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "extensions": {
+                "KHR_lights_punctual": {
+                    "light": 0
+                }
+            }
+        }
+    ],
+    "scene": 0,
+    "scenes": [{"nodes": [0]}]
+}

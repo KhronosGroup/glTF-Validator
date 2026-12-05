@@ -1,0 +1,36 @@
+{
+    "uri": "test/ext/KHR_animation_pointer/data/animation/channel/target/pointer_to_extras.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.11",
+    "issues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 1,
+        "messages": [
+            {
+                "code": "KHR_ANIMATION_POINTER_CANNOT_VALIDATE_EXTRAS",
+                "message": "Cannot validate pointers into non-standardized extras.",
+                "severity": 3,
+                "pointer": "/animations/0/channels/0/target/extensions/KHR_animation_pointer"
+            }
+        ],
+        "truncated": false
+    },
+    "info": {
+        "version": "2.0",
+        "extensionsUsed": ["KHR_animation_pointer"],
+        "animationCount": 1,
+        "materialCount": 0,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": false,
+        "drawCallCount": 0,
+        "totalVertexCount": 0,
+        "totalTriangleCount": 0,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 0
+    }
+}

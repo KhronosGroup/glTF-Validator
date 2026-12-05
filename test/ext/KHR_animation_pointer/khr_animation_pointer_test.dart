@@ -39,4 +39,109 @@ Future main() async {
       expect(pointer1.extensions, isEmpty);
     });
   });
+
+  group('Default PBR factors', () {
+    for (final material in const <String, Map<String, Object>>{
+      'omitted pbrMetallicRoughness': {},
+      'empty pbrMetallicRoughness': {'pbrMetallicRoughness': <String, Object>{}}
+    }.entries) {
+      group(material.key, () {
+        for (final factor in const <String, String>{
+          'baseColorFactor': 'VEC4',
+          'metallicFactor': 'SCALAR',
+          'roughnessFactor': 'SCALAR'
+        }.entries) {
+          final pointer = '/materials/0/pbrMetallicRoughness/${factor.key}';
+          test('${factor.key} accepts ${factor.value}', () {
+            _expectPointerIssues(pointer, factor.value, [],
+                material: material.value);
+          });
+          test('${factor.key} rejects an incompatible output type', () {
+            _expectPointerIssues(
+                pointer, 'VEC3', ['KHR_ANIMATION_POINTER_VECTOR_SIZE_MISMATCH'],
+                material: material.value);
+          });
+        }
+      });
+    }
+  });
+
+  group('Undefined material properties', () {
+    const pbr = '/materials/0/pbrMetallicRoughness';
+    for (final pointer in const [
+      pbr,
+      '$pbr/baseColorFactor/0',
+      '$pbr/metallicFactor/extra',
+      '$pbr/roughnessFactor/extra',
+      '$pbr/baseColorTexture/extensions/KHR_texture_transform/rotation',
+      '$pbr/metallicRoughnessTexture/extensions/KHR_texture_transform/rotation',
+      '$pbr/extensions/UNKNOWN_extension/factor',
+      '$pbr/extras/factor',
+      '/materials/0/extensions/KHR_materials_sheen/sheenRoughnessFactor',
+      '/materials/1/pbrMetallicRoughness/metallicFactor'
+    ]) {
+      test(pointer, () {
+        _expectPointerIssues(
+            pointer, 'SCALAR', ['KHR_ANIMATION_POINTER_INVALID_POINTER']);
+      });
+    }
+  });
+
+  group('Perspective zfar', () {
+    test('omitted zfar is undefined', () {
+      _expectPointerIssues('/cameras/0/perspective/zfar', 'SCALAR',
+          ['KHR_ANIMATION_POINTER_INVALID_POINTER'],
+          perspective: {'yfov': 1.0, 'znear': 0.1});
+    });
+    test('explicit zfar is defined', () {
+      _expectPointerIssues('/cameras/0/perspective/zfar', 'SCALAR', [],
+          perspective: {'yfov': 1.0, 'znear': 0.1, 'zfar': 100.0});
+    });
+  });
+}
+
+void _expectPointerIssues(
+    String pointer, String outputType, List<String> expectedIssues,
+    {Map<String, Object> material = const <String, Object>{},
+    Map<String, Object> perspective}) {
+  final context =
+      Context(options: ValidationOptions(ignoredIssues: ['UNUSED_OBJECT']));
+  Gltf.fromMap({
+    'asset': {'version': '2.0'},
+    'extensionsUsed': ['KHR_animation_pointer'],
+    'materials': [material],
+    if (perspective != null)
+      'cameras': [
+        {'type': 'perspective', 'perspective': perspective}
+      ],
+    'accessors': [
+      {
+        'count': 2,
+        'type': 'SCALAR',
+        'componentType': 5126,
+        'min': [0],
+        'max': [1]
+      },
+      {'count': 2, 'type': outputType, 'componentType': 5126}
+    ],
+    'animations': [
+      {
+        'channels': [
+          {
+            'sampler': 0,
+            'target': {
+              'path': 'pointer',
+              'extensions': {
+                'KHR_animation_pointer': {'pointer': pointer}
+              }
+            }
+          }
+        ],
+        'samplers': [
+          {'input': 0, 'output': 1}
+        ]
+      }
+    ]
+  }, context);
+  expect(context.issues.map((issue) => issue.type.code), expectedIssues);
 }
