@@ -39,6 +39,8 @@ import 'package:gltf/src/ext/KHR_node_hoverability/khr_node_hoverability.dart';
 import 'package:gltf/src/ext/KHR_node_selectability/khr_node_selectability.dart';
 import 'package:gltf/src/ext/KHR_node_visibility/khr_node_visibility.dart';
 import 'package:gltf/src/ext/KHR_texture_transform/khr_texture_transform.dart';
+import 'package:gltf/src/ext/OMI_collider/omi_collider.dart';
+import 'package:gltf/src/ext/OMI_physics_body/omi_physics_body.dart';
 import 'package:gltf/src/hash.dart';
 import 'package:meta/meta.dart';
 
@@ -65,6 +67,8 @@ export 'package:gltf/src/ext/KHR_node_hoverability/khr_node_hoverability.dart';
 export 'package:gltf/src/ext/KHR_node_selectability/khr_node_selectability.dart';
 export 'package:gltf/src/ext/KHR_node_visibility/khr_node_visibility.dart';
 export 'package:gltf/src/ext/KHR_texture_transform/khr_texture_transform.dart';
+export 'package:gltf/src/ext/OMI_collider/omi_collider.dart';
+export 'package:gltf/src/ext/OMI_physics_body/omi_physics_body.dart';
 
 class Extension {
   const Extension(this.name, this.functions,
@@ -132,5 +136,7 @@ const List<Extension> kDefaultExtensions = <Extension>[
   khrNodeHoverabilityExtension,
   khrNodeSelectabilityExtension,
   khrNodeVisibilityExtension,
-  khrTextureTransformExtension
+  khrTextureTransformExtension,
+  omiColliderExtension,
+  omiPhysicsBodyExtension
 ];
