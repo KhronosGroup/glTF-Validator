@@ -1,0 +1,92 @@
+{
+    "uri": "test/ext/KHR_gaussian_splatting/data/primitive/incomplete_spherical_harmonics.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.11",
+    "issues": {
+        "numErrors": 10,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS",
+                "message": "Spherical harmonics of degree 1 are used, but attribute 'KHR_gaussian_splatting:SH_DEGREE_1_COEF_2' is not defined. All coefficients of the used degree and of all lower degrees must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS",
+                "message": "Spherical harmonics of degree 2 are used, but attribute 'KHR_gaussian_splatting:SH_DEGREE_1_COEF_0' is not defined. All coefficients of the used degree and of all lower degrees must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS",
+                "message": "Spherical harmonics of degree 2 are used, but attribute 'KHR_gaussian_splatting:SH_DEGREE_1_COEF_1' is not defined. All coefficients of the used degree and of all lower degrees must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS",
+                "message": "Spherical harmonics of degree 2 are used, but attribute 'KHR_gaussian_splatting:SH_DEGREE_1_COEF_2' is not defined. All coefficients of the used degree and of all lower degrees must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS",
+                "message": "Spherical harmonics of degree 3 are used, but attribute 'KHR_gaussian_splatting:SH_DEGREE_3_COEF_0' is not defined. All coefficients of the used degree and of all lower degrees must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/2/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS",
+                "message": "Spherical harmonics of degree 3 are used, but attribute 'KHR_gaussian_splatting:SH_DEGREE_3_COEF_1' is not defined. All coefficients of the used degree and of all lower degrees must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/2/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS",
+                "message": "Spherical harmonics of degree 3 are used, but attribute 'KHR_gaussian_splatting:SH_DEGREE_3_COEF_2' is not defined. All coefficients of the used degree and of all lower degrees must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/2/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS",
+                "message": "Spherical harmonics of degree 3 are used, but attribute 'KHR_gaussian_splatting:SH_DEGREE_3_COEF_3' is not defined. All coefficients of the used degree and of all lower degrees must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/2/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS",
+                "message": "Spherical harmonics of degree 3 are used, but attribute 'KHR_gaussian_splatting:SH_DEGREE_3_COEF_4' is not defined. All coefficients of the used degree and of all lower degrees must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/2/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS",
+                "message": "Spherical harmonics of degree 3 are used, but attribute 'KHR_gaussian_splatting:SH_DEGREE_3_COEF_5' is not defined. All coefficients of the used degree and of all lower degrees must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/2/attributes"
+            }
+        ],
+        "truncated": false
+    },
+    "info": {
+        "version": "2.0",
+        "extensionsUsed": [
+            "KHR_gaussian_splatting"
+        ],
+        "animationCount": 0,
+        "materialCount": 0,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 3,
+        "totalVertexCount": 6,
+        "totalTriangleCount": 0,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 14
+    }
+}

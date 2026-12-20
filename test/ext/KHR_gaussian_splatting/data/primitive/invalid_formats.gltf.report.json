@@ -1,0 +1,80 @@
+{
+    "uri": "test/ext/KHR_gaussian_splatting/data/primitive/invalid_formats.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.11",
+    "issues": {
+        "numErrors": 8,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [
+            {
+                "code": "MESH_PRIMITIVE_ATTRIBUTES_ACCESSOR_INVALID_FORMAT",
+                "message": "Invalid accessor format '{VEC4, UNSIGNED_BYTE normalized}' for this attribute semantic. Must be one of ('{VEC4, FLOAT}', '{VEC4, BYTE normalized}', '{VEC4, SHORT normalized}').",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_gaussian_splatting:ROTATION"
+            },
+            {
+                "code": "MESH_PRIMITIVE_ATTRIBUTES_ACCESSOR_INVALID_FORMAT",
+                "message": "Invalid accessor format '{VEC3, BYTE normalized}' for this attribute semantic. Must be one of ('{VEC3, FLOAT}', '{VEC3, UNSIGNED_BYTE}', '{VEC3, UNSIGNED_BYTE normalized}', '{VEC3, UNSIGNED_SHORT}', '{VEC3, UNSIGNED_SHORT normalized}').",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_gaussian_splatting:SCALE"
+            },
+            {
+                "code": "MESH_PRIMITIVE_ATTRIBUTES_ACCESSOR_INVALID_FORMAT",
+                "message": "Invalid accessor format '{VEC2, FLOAT}' for this attribute semantic. Must be one of ('{SCALAR, FLOAT}', '{SCALAR, UNSIGNED_BYTE normalized}', '{SCALAR, UNSIGNED_SHORT normalized}').",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_gaussian_splatting:OPACITY"
+            },
+            {
+                "code": "MESH_PRIMITIVE_ATTRIBUTES_ACCESSOR_INVALID_FORMAT",
+                "message": "Invalid accessor format '{VEC3, UNSIGNED_SHORT normalized}' for this attribute semantic. Must be one of ('{VEC3, FLOAT}').",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_gaussian_splatting:SH_DEGREE_0_COEF_0"
+            },
+            {
+                "code": "MESH_PRIMITIVE_ATTRIBUTES_ACCESSOR_INVALID_FORMAT",
+                "message": "Invalid accessor format '{VEC3, FLOAT}' for this attribute semantic. Must be one of ('{VEC4, FLOAT}', '{VEC4, BYTE normalized}', '{VEC4, SHORT normalized}').",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/attributes/KHR_gaussian_splatting:ROTATION"
+            },
+            {
+                "code": "MESH_PRIMITIVE_ATTRIBUTES_ACCESSOR_INVALID_FORMAT",
+                "message": "Invalid accessor format '{VEC3, SHORT}' for this attribute semantic. Must be one of ('{VEC3, FLOAT}', '{VEC3, UNSIGNED_BYTE}', '{VEC3, UNSIGNED_BYTE normalized}', '{VEC3, UNSIGNED_SHORT}', '{VEC3, UNSIGNED_SHORT normalized}').",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/attributes/KHR_gaussian_splatting:SCALE"
+            },
+            {
+                "code": "MESH_PRIMITIVE_ATTRIBUTES_ACCESSOR_INVALID_FORMAT",
+                "message": "Invalid accessor format '{SCALAR, UNSIGNED_BYTE}' for this attribute semantic. Must be one of ('{SCALAR, FLOAT}', '{SCALAR, UNSIGNED_BYTE normalized}', '{SCALAR, UNSIGNED_SHORT normalized}').",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/attributes/KHR_gaussian_splatting:OPACITY"
+            },
+            {
+                "code": "MESH_PRIMITIVE_ATTRIBUTES_ACCESSOR_INVALID_FORMAT",
+                "message": "Invalid accessor format '{VEC4, FLOAT}' for this attribute semantic. Must be one of ('{VEC3, FLOAT}').",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/attributes/KHR_gaussian_splatting:SH_DEGREE_0_COEF_0"
+            }
+        ],
+        "truncated": false
+    },
+    "info": {
+        "version": "2.0",
+        "extensionsUsed": [
+            "KHR_gaussian_splatting"
+        ],
+        "animationCount": 0,
+        "materialCount": 0,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 2,
+        "totalVertexCount": 4,
+        "totalTriangleCount": 0,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 5
+    }
+}

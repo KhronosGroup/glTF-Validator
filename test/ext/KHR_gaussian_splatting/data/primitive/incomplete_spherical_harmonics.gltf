@@ -1,0 +1,278 @@
+{
+    "asset": {
+        "version": "2.0"
+    },
+    "extensionsUsed": [
+        "KHR_gaussian_splatting"
+    ],
+    "accessors": [
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3",
+            "min": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "max": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC4"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "SCALAR"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3",
+            "min": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "max": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC4"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "SCALAR"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3",
+            "min": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "max": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC4"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "SCALAR"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        }
+    ],
+    "meshes": [
+        {
+            "primitives": [
+                {
+                    "attributes": {
+                        "POSITION": 0,
+                        "KHR_gaussian_splatting:ROTATION": 1,
+                        "KHR_gaussian_splatting:SCALE": 2,
+                        "KHR_gaussian_splatting:OPACITY": 3,
+                        "KHR_gaussian_splatting:SH_DEGREE_0_COEF_0": 4,
+                        "KHR_gaussian_splatting:SH_DEGREE_1_COEF_0": 5,
+                        "KHR_gaussian_splatting:SH_DEGREE_1_COEF_1": 6
+                    },
+                    "mode": 0,
+                    "extensions": {
+                        "KHR_gaussian_splatting": {
+                            "kernel": "ellipse",
+                            "colorSpace": "srgb_rec709_display"
+                        }
+                    }
+                },
+                {
+                    "attributes": {
+                        "POSITION": 7,
+                        "KHR_gaussian_splatting:ROTATION": 8,
+                        "KHR_gaussian_splatting:SCALE": 9,
+                        "KHR_gaussian_splatting:OPACITY": 10,
+                        "KHR_gaussian_splatting:SH_DEGREE_0_COEF_0": 11,
+                        "KHR_gaussian_splatting:SH_DEGREE_2_COEF_0": 12,
+                        "KHR_gaussian_splatting:SH_DEGREE_2_COEF_1": 13,
+                        "KHR_gaussian_splatting:SH_DEGREE_2_COEF_2": 14,
+                        "KHR_gaussian_splatting:SH_DEGREE_2_COEF_3": 15,
+                        "KHR_gaussian_splatting:SH_DEGREE_2_COEF_4": 16
+                    },
+                    "mode": 0,
+                    "extensions": {
+                        "KHR_gaussian_splatting": {
+                            "kernel": "ellipse",
+                            "colorSpace": "srgb_rec709_display"
+                        }
+                    }
+                },
+                {
+                    "attributes": {
+                        "POSITION": 17,
+                        "KHR_gaussian_splatting:ROTATION": 18,
+                        "KHR_gaussian_splatting:SCALE": 19,
+                        "KHR_gaussian_splatting:OPACITY": 20,
+                        "KHR_gaussian_splatting:SH_DEGREE_0_COEF_0": 21,
+                        "KHR_gaussian_splatting:SH_DEGREE_1_COEF_0": 22,
+                        "KHR_gaussian_splatting:SH_DEGREE_1_COEF_1": 23,
+                        "KHR_gaussian_splatting:SH_DEGREE_1_COEF_2": 24,
+                        "KHR_gaussian_splatting:SH_DEGREE_2_COEF_0": 25,
+                        "KHR_gaussian_splatting:SH_DEGREE_2_COEF_1": 26,
+                        "KHR_gaussian_splatting:SH_DEGREE_2_COEF_2": 27,
+                        "KHR_gaussian_splatting:SH_DEGREE_2_COEF_3": 28,
+                        "KHR_gaussian_splatting:SH_DEGREE_2_COEF_4": 29,
+                        "KHR_gaussian_splatting:SH_DEGREE_3_COEF_6": 30
+                    },
+                    "mode": 0,
+                    "extensions": {
+                        "KHR_gaussian_splatting": {
+                            "kernel": "ellipse",
+                            "colorSpace": "srgb_rec709_display"
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "mesh": 0
+        }
+    ],
+    "scenes": [
+        {
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "scene": 0
+}

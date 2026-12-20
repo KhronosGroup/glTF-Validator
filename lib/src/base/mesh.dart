@@ -183,9 +183,39 @@ class MeshPrimitive extends GltfProperty {
       return index;
     }
 
+    /// Checks semantics using the `<extension>:<attribute>` syntax.
+    /// Returns false if the semantic does not use that syntax.
+    bool checkExtensionAttributeSemanticName(String semantic) {
+      final colonIndex = semantic.indexOf(':');
+      if (colonIndex == -1) {
+        return false;
+      }
+
+      final extensionName = semantic.substring(0, colonIndex);
+      final attributeName = semantic.substring(colonIndex + 1);
+
+      // The extension must be declared in extensionsUsed. When the extension
+      // is supported, the semantic must be defined by it (i.e., have
+      // registered accessor formats) unless it starts with an underscore.
+      // Semantics of unsupported extensions cannot be checked.
+      if (!context.extensionsUsed.contains(extensionName) ||
+          attributeName.isEmpty ||
+          (context.extensionsLoaded.contains(extensionName) &&
+              attributeName.codeUnitAt(0) != 95 /*underscore*/ &&
+              !context.attributeAccessorFormats.containsKey(semantic))) {
+        context.addIssue(SemanticError.meshPrimitiveInvalidAttribute,
+            name: semantic);
+      }
+      return true;
+    }
+
     void checkAttributeSemanticName(String semantic) {
       // Skip on custom semantics
       if (semantic.isNotEmpty && semantic.codeUnitAt(0) == 95 /*underscore*/) {
+        return;
+      }
+
+      if (checkExtensionAttributeSemanticName(semantic)) {
         return;
       }
 
@@ -327,6 +357,10 @@ class MeshPrimitive extends GltfProperty {
     return primitive;
   }
 
+  /// Attribute semantics as defined in the asset; available before linking.
+  Iterable<String> get attributeSemantics =>
+      _attributesIndices?.keys ?? const <String>[];
+
   int get count => _count;
   int get vertexCount => _vertexCount;
   List<Map<String, Accessor>> get targets => _targets;
@@ -378,7 +412,7 @@ class MeshPrimitive extends GltfProperty {
 
           final format = AccessorFormat.fromAccessor(accessor);
           final validFormats =
-              context.attributeAccessorFormats[semantic.split('_')[0]];
+              context.attributeAccessorFormats[_formatsKey(semantic)];
           if (validFormats != null) {
             if (!validFormats.contains(format)) {
               context.addIssue(
@@ -411,6 +445,18 @@ class MeshPrimitive extends GltfProperty {
                 context.addElementChecker(accessor,
                     ClampedRangeFloatChecker(context.getPointerString()));
                 context.path.removeLast();
+              } else {
+                final checkerFactory =
+                    context.attributeElementCheckers[semantic];
+                if (checkerFactory != null) {
+                  context.path.add(semantic);
+                  final checker =
+                      checkerFactory(accessor, context.getPointerString());
+                  if (checker != null) {
+                    context.addElementChecker(accessor, checker);
+                  }
+                  context.path.removeLast();
+                }
               }
             }
           } else if (accessor.componentType == gl.UNSIGNED_INT) {
@@ -657,6 +703,11 @@ class MeshPrimitive extends GltfProperty {
     assert(texCoord < texCoordCount);
     _unusedTexCoords[texCoord] = -1;
   }
+
+  // Extension-defined semantics (`<extension>:<attribute>`) are registered
+  // with their full names, indexed core semantics with their prefixes.
+  static String _formatsKey(String semantic) =>
+      semantic.contains(':') ? semantic : semantic.split('_')[0];
 
   void _checkAccessorRefs(Accessor accessor, String semantic, Context context) {
     if (accessor.bufferView.byteStride == -1) {

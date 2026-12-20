@@ -1,0 +1,24 @@
+{
+    "primitive": {
+        "name": "mesh.primitive.KHR_gaussian_splatting",
+        "tests": {
+            "attribute_names.gltf": "Extension-prefixed attribute names",
+            "custom_property.gltf": "Custom property",
+            "incomplete_spherical_harmonics.gltf": "Incomplete spherical harmonics",
+            "invalid_formats.gltf": "Invalid attribute accessor formats",
+            "invalid_mode.gltf": "Invalid primitive mode",
+            "invalid_opacity.gltf": "Opacity values out of range",
+            "invalid_properties.gltf": "Missing or invalid properties",
+            "missing_attributes.gltf": "Missing required attributes",
+            "negative_scale.gltf": "Negative scale values",
+            "no_extension_object.gltf": "Attributes without the extension object",
+            "non_unit_rotation.gltf": "Non-unit rotation quaternions",
+            "undeclared_extension.gltf": "Undeclared extension",
+            "unexpected_extension.gltf": "Unexpected extension object location",
+            "unknown_kernel.gltf": "Unknown kernel",
+            "unknown_values.gltf": "Unknown property values",
+            "valid.gltf": "Valid",
+            "valid_quantized.gltf": "Valid with quantized attributes and higher-degree spherical harmonics"
+        }
+    }
+}

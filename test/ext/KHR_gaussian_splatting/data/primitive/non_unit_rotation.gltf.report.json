@@ -1,0 +1,52 @@
+{
+    "uri": "test/ext/KHR_gaussian_splatting/data/primitive/non_unit_rotation.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.11",
+    "issues": {
+        "numErrors": 2,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_ROTATION_NON_UNIT",
+                "message": "Rotation quaternion at accessor indices 0..3 is not of unit length: 2.0.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_gaussian_splatting:ROTATION"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_ROTATION_NON_UNIT",
+                "message": "Rotation quaternion at accessor indices 0..3 is not of unit length: 0.500015259254738.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/attributes/KHR_gaussian_splatting:ROTATION"
+            }
+        ],
+        "truncated": false
+    },
+    "info": {
+        "version": "2.0",
+        "extensionsUsed": [
+            "KHR_gaussian_splatting"
+        ],
+        "resources": [
+            {
+                "pointer": "/buffers/0",
+                "mimeType": "application/gltf-buffer",
+                "storage": "data-uri",
+                "byteLength": 208
+            }
+        ],
+        "animationCount": 0,
+        "materialCount": 0,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 2,
+        "totalVertexCount": 4,
+        "totalTriangleCount": 0,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 5
+    }
+}

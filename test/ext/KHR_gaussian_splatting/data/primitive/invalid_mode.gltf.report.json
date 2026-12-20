@@ -1,0 +1,44 @@
+{
+    "uri": "test/ext/KHR_gaussian_splatting/data/primitive/invalid_mode.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.11",
+    "issues": {
+        "numErrors": 2,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INVALID_MODE",
+                "message": "Primitive mode must be POINTS for the 'ellipse' kernel. Found TRIANGLES instead.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_INVALID_MODE",
+                "message": "Primitive mode must be POINTS for the 'ellipse' kernel. Found TRIANGLES instead.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1"
+            }
+        ],
+        "truncated": false
+    },
+    "info": {
+        "version": "2.0",
+        "extensionsUsed": [
+            "KHR_gaussian_splatting"
+        ],
+        "animationCount": 0,
+        "materialCount": 0,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 2,
+        "totalVertexCount": 6,
+        "totalTriangleCount": 2,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 5
+    }
+}

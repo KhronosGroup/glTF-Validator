@@ -1,0 +1,68 @@
+{
+    "uri": "test/ext/KHR_gaussian_splatting/data/primitive/invalid_properties.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.11",
+    "issues": {
+        "numErrors": 6,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [
+            {
+                "code": "UNDEFINED_PROPERTY",
+                "message": "Property 'kernel' must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/extensions/KHR_gaussian_splatting"
+            },
+            {
+                "code": "UNDEFINED_PROPERTY",
+                "message": "Property 'colorSpace' must be defined.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/extensions/KHR_gaussian_splatting"
+            },
+            {
+                "code": "TYPE_MISMATCH",
+                "message": "Type mismatch. Property value 1 is not a 'string'.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/extensions/KHR_gaussian_splatting/kernel"
+            },
+            {
+                "code": "TYPE_MISMATCH",
+                "message": "Type mismatch. Property value true is not a 'string'.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/extensions/KHR_gaussian_splatting/colorSpace"
+            },
+            {
+                "code": "TYPE_MISMATCH",
+                "message": "Type mismatch. Property value [] is not a 'string'.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/extensions/KHR_gaussian_splatting/projection"
+            },
+            {
+                "code": "TYPE_MISMATCH",
+                "message": "Type mismatch. Property value {} is not a 'string'.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/extensions/KHR_gaussian_splatting/sortingMethod"
+            }
+        ],
+        "truncated": false
+    },
+    "info": {
+        "version": "2.0",
+        "extensionsUsed": [
+            "KHR_gaussian_splatting"
+        ],
+        "animationCount": 0,
+        "materialCount": 0,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 2,
+        "totalVertexCount": 4,
+        "totalTriangleCount": 0,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 5
+    }
+}

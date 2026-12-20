@@ -1,0 +1,88 @@
+{
+    "uri": "test/ext/KHR_gaussian_splatting/data/primitive/attribute_names.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.11",
+    "issues": {
+        "numErrors": 8,
+        "numWarnings": 0,
+        "numInfos": 1,
+        "numHints": 0,
+        "messages": [
+            {
+                "code": "UNSUPPORTED_EXTENSION",
+                "message": "Cannot validate an extension as it is not supported by the validator: 'EXT_unknown'.",
+                "severity": 2,
+                "pointer": "/extensionsUsed/2"
+            },
+            {
+                "code": "MESH_PRIMITIVE_INVALID_ATTRIBUTE",
+                "message": "Invalid attribute name.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_gaussian_splatting:UNDEFINED"
+            },
+            {
+                "code": "MESH_PRIMITIVE_INVALID_ATTRIBUTE",
+                "message": "Invalid attribute name.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_gaussian_splatting:SH_DEGREE_4_COEF_0"
+            },
+            {
+                "code": "MESH_PRIMITIVE_INVALID_ATTRIBUTE",
+                "message": "Invalid attribute name.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_gaussian_splatting:SH_DEGREE_1_COEF_3"
+            },
+            {
+                "code": "MESH_PRIMITIVE_INVALID_ATTRIBUTE",
+                "message": "Invalid attribute name.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_gaussian_splatting:SH_DEGREE_01_COEF_0"
+            },
+            {
+                "code": "MESH_PRIMITIVE_INVALID_ATTRIBUTE",
+                "message": "Invalid attribute name.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_gaussian_splatting:"
+            },
+            {
+                "code": "MESH_PRIMITIVE_INVALID_ATTRIBUTE",
+                "message": "Invalid attribute name.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/EXT_undeclared:ATTRIBUTE"
+            },
+            {
+                "code": "MESH_PRIMITIVE_INVALID_ATTRIBUTE",
+                "message": "Invalid attribute name.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/KHR_materials_unlit:ATTRIBUTE"
+            },
+            {
+                "code": "MESH_PRIMITIVE_INVALID_ATTRIBUTE",
+                "message": "Invalid attribute name.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes/:ATTRIBUTE"
+            }
+        ],
+        "truncated": false
+    },
+    "info": {
+        "version": "2.0",
+        "extensionsUsed": [
+            "KHR_gaussian_splatting",
+            "KHR_materials_unlit",
+            "EXT_unknown"
+        ],
+        "animationCount": 0,
+        "materialCount": 0,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 1,
+        "totalVertexCount": 2,
+        "totalTriangleCount": 0,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 15
+    }
+}

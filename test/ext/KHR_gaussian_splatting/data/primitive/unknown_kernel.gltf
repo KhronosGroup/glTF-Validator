@@ -1,0 +1,80 @@
+{
+    "asset": {
+        "version": "2.0"
+    },
+    "extensionsUsed": [
+        "KHR_gaussian_splatting",
+        "EXT_gaussian_splatting_kernel_customShape"
+    ],
+    "accessors": [
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3",
+            "min": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "max": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC4"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "SCALAR"
+        }
+    ],
+    "meshes": [
+        {
+            "primitives": [
+                {
+                    "attributes": {
+                        "POSITION": 0,
+                        "KHR_gaussian_splatting:SCALE": 1,
+                        "KHR_gaussian_splatting:ROTATION": 2,
+                        "EXT_gaussian_splatting_kernel_customShape:CUSTOM_ATTRIBUTE": 3
+                    },
+                    "mode": 0,
+                    "extensions": {
+                        "KHR_gaussian_splatting": {
+                            "kernel": "customShape",
+                            "colorSpace": "srgb_rec709_display",
+                            "extensions": {
+                                "EXT_gaussian_splatting_kernel_customShape": {
+                                    "customParameter1": 1.0
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "mesh": 0
+        }
+    ],
+    "scenes": [
+        {
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "scene": 0
+}

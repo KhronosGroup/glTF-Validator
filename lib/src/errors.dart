@@ -210,6 +210,16 @@ class DataError extends IssueType {
           'non-zero value (${args[2]}).',
       Severity.Warning);
 
+  static final DataError khrGaussianSplattingRotationNonUnit = DataError._(
+      'KHR_GAUSSIAN_SPLATTING_ROTATION_NON_UNIT',
+      (args) => 'Rotation quaternion at accessor indices '
+          '${args[0]}..${args[1]} is not of unit length: ${args[2]}.');
+
+  static final DataError khrGaussianSplattingScaleNegative = DataError._(
+      'KHR_GAUSSIAN_SPLATTING_SCALE_NEGATIVE',
+      (args) => 'Scale accessor element at index ${args[0]} '
+          '(component index ${args[1]}) is negative: ${args[2]}.');
+
   DataError._(String type, ErrorFunction message,
       [Severity severity = Severity.Error])
       : super(type, message, severity);
@@ -501,6 +511,24 @@ class SemanticError extends IssueType {
           'KHR_ANIMATION_POINTER_ANIMATION_CHANNEL_TARGET_PATH',
           (args) => 'This extension requires the animation channel target path '
               "to be 'pointer'. Found ${_q(args[0])} instead.");
+
+  static final SemanticError khrGaussianSplattingIncompleteSphericalHarmonics =
+      SemanticError._(
+          'KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS',
+          (args) => 'Spherical harmonics of degree ${args[0]} are used, but '
+              'attribute ${_q(args[1])} is not defined. All coefficients of '
+              'the used degree and of all lower degrees must be defined.');
+
+  static final SemanticError khrGaussianSplattingInvalidMode = SemanticError._(
+      'KHR_GAUSSIAN_SPLATTING_INVALID_MODE',
+      (args) => 'Primitive mode must be POINTS for the ${_q(args[1])} '
+          'kernel. Found ${args[0]} instead.');
+
+  static final SemanticError khrGaussianSplattingMissingAttribute =
+      SemanticError._(
+          'KHR_GAUSSIAN_SPLATTING_MISSING_ATTRIBUTE',
+          (args) => 'Attribute ${_q(args[0])} is required '
+              'for the ${_q(args[1])} kernel.');
 
   static final SemanticError khrLightsPunctualLightSpotAngles = SemanticError._(
       'KHR_LIGHTS_PUNCTUAL_LIGHT_SPOT_ANGLES',

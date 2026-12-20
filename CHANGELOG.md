@@ -4,6 +4,12 @@
 
 ### New Features
 
+* Added support for the `KHR_gaussian_splatting` extension.
+  * Added `KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS`, `KHR_GAUSSIAN_SPLATTING_INVALID_MODE`, and `KHR_GAUSSIAN_SPLATTING_MISSING_ATTRIBUTE` validation errors.
+  * Added `KHR_GAUSSIAN_SPLATTING_ROTATION_NON_UNIT` and `KHR_GAUSSIAN_SPLATTING_SCALE_NEGATIVE` data validation errors.
+
+* Added support for extension-defined vertex attribute semantics using the `<extension>:<attribute>` syntax. Such semantics are accepted when the extension is listed in `extensionsUsed`; when the extension is supported by the validator, the semantic must be defined by it or start with an underscore after the colon.
+
 * Added support for the `KHR_materials_retroreflection` extension.
 
 * Added support for the `KHR_node_hoverability` and `KHR_node_selectability` extensions.

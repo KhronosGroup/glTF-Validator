@@ -318,6 +318,13 @@ class Context {
     }
   };
 
+  /// Data checks for vertex attribute semantics. A checker is created
+  /// for each attribute accessor with a valid format; the factory may
+  /// return `null` when the format does not need a check.
+  final Map<String, ElementChecker Function(Accessor accessor, String path)>
+      attributeElementCheckers =
+      <String, ElementChecker Function(Accessor accessor, String path)>{};
+
   final animationChannelTargetPaths = [...ANIMATION_CHANNEL_TARGET_PATHS];
 }
 

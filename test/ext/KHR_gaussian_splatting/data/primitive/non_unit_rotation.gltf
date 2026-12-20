@@ -1,0 +1,210 @@
+{
+    "asset": {
+        "version": "2.0"
+    },
+    "extensionsUsed": [
+        "KHR_gaussian_splatting"
+    ],
+    "accessors": [
+        {
+            "bufferView": 0,
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3",
+            "min": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "max": [
+                1.0,
+                2.0,
+                3.0
+            ]
+        },
+        {
+            "bufferView": 1,
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC4"
+        },
+        {
+            "bufferView": 2,
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "bufferView": 3,
+            "componentType": 5126,
+            "count": 2,
+            "type": "SCALAR"
+        },
+        {
+            "bufferView": 4,
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "bufferView": 5,
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3",
+            "min": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "max": [
+                1.0,
+                2.0,
+                3.0
+            ]
+        },
+        {
+            "bufferView": 6,
+            "componentType": 5122,
+            "normalized": true,
+            "count": 2,
+            "type": "VEC4"
+        },
+        {
+            "bufferView": 7,
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "bufferView": 8,
+            "componentType": 5126,
+            "count": 2,
+            "type": "SCALAR"
+        },
+        {
+            "bufferView": 9,
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        }
+    ],
+    "buffers": [
+        {
+            "uri": "data:application/octet-stream;base64,AAAAAAAAAAAAAAAAAACAPwAAAEAAAEBAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAgD/NzMw9zcxMPpqZmT4AAIA/AACAPwAAgD8AAAA/AACAPwAAAD8AAAC/AACAPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgD8AAABAAABAQAAAAAAAAABAAAAAAAAA/3/NzMw9zcxMPpqZmT4AAIA/AACAPwAAgD8AAAA/AACAPwAAAD8AAAC/AACAPwAAAAAAAAAAAAAAAA==",
+            "byteLength": 208
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteOffset": 0,
+            "byteLength": 24,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 24,
+            "byteLength": 32,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 56,
+            "byteLength": 24,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 80,
+            "byteLength": 8,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 88,
+            "byteLength": 24,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 112,
+            "byteLength": 24,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 136,
+            "byteLength": 16,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 152,
+            "byteLength": 24,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 176,
+            "byteLength": 8,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 184,
+            "byteLength": 24,
+            "target": 34962
+        }
+    ],
+    "meshes": [
+        {
+            "primitives": [
+                {
+                    "attributes": {
+                        "POSITION": 0,
+                        "KHR_gaussian_splatting:ROTATION": 1,
+                        "KHR_gaussian_splatting:SCALE": 2,
+                        "KHR_gaussian_splatting:OPACITY": 3,
+                        "KHR_gaussian_splatting:SH_DEGREE_0_COEF_0": 4
+                    },
+                    "mode": 0,
+                    "extensions": {
+                        "KHR_gaussian_splatting": {
+                            "kernel": "ellipse",
+                            "colorSpace": "srgb_rec709_display"
+                        }
+                    }
+                },
+                {
+                    "attributes": {
+                        "POSITION": 5,
+                        "KHR_gaussian_splatting:ROTATION": 6,
+                        "KHR_gaussian_splatting:SCALE": 7,
+                        "KHR_gaussian_splatting:OPACITY": 8,
+                        "KHR_gaussian_splatting:SH_DEGREE_0_COEF_0": 9
+                    },
+                    "mode": 0,
+                    "extensions": {
+                        "KHR_gaussian_splatting": {
+                            "kernel": "ellipse",
+                            "colorSpace": "srgb_rec709_display"
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "mesh": 0
+        }
+    ],
+    "scenes": [
+        {
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "scene": 0
+}

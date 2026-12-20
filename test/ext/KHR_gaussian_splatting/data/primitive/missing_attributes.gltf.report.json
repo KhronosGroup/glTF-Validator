@@ -1,0 +1,68 @@
+{
+    "uri": "test/ext/KHR_gaussian_splatting/data/primitive/missing_attributes.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.11",
+    "issues": {
+        "numErrors": 5,
+        "numWarnings": 1,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [
+            {
+                "code": "MESH_PRIMITIVE_NO_POSITION",
+                "message": "No POSITION attribute found.",
+                "severity": 1,
+                "pointer": "/meshes/0/primitives/1/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_MISSING_ATTRIBUTE",
+                "message": "Attribute 'KHR_gaussian_splatting:ROTATION' is required for the 'ellipse' kernel.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_MISSING_ATTRIBUTE",
+                "message": "Attribute 'KHR_gaussian_splatting:SCALE' is required for the 'ellipse' kernel.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_MISSING_ATTRIBUTE",
+                "message": "Attribute 'KHR_gaussian_splatting:OPACITY' is required for the 'ellipse' kernel.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/0/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_MISSING_ATTRIBUTE",
+                "message": "Attribute 'POSITION' is required for the 'ellipse' kernel.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/attributes"
+            },
+            {
+                "code": "KHR_GAUSSIAN_SPLATTING_MISSING_ATTRIBUTE",
+                "message": "Attribute 'KHR_gaussian_splatting:SH_DEGREE_0_COEF_0' is required for the 'ellipse' kernel.",
+                "severity": 0,
+                "pointer": "/meshes/0/primitives/1/attributes"
+            }
+        ],
+        "truncated": false
+    },
+    "info": {
+        "version": "2.0",
+        "extensionsUsed": [
+            "KHR_gaussian_splatting"
+        ],
+        "animationCount": 0,
+        "materialCount": 0,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 2,
+        "totalVertexCount": 4,
+        "totalTriangleCount": 0,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 3
+    }
+}

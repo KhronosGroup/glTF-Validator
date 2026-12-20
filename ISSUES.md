@@ -43,6 +43,9 @@
 |INVALID_GL_VALUE|Invalid value `%1` for GL type '`%2`'.|Error|
 |KHR_ANIMATION_POINTER_ANIMATION_CHANNEL_TARGET_NODE|This extension requires the animation channel target node to be undefined.|Error|
 |KHR_ANIMATION_POINTER_ANIMATION_CHANNEL_TARGET_PATH|This extension requires the animation channel target path to be 'pointer'. Found '`%1`' instead.|Error|
+|KHR_GAUSSIAN_SPLATTING_INCOMPLETE_SPHERICAL_HARMONICS|Spherical harmonics of degree `%1` are used, but attribute '`%2`' is not defined. All coefficients of the used degree and of all lower degrees must be defined.|Error|
+|KHR_GAUSSIAN_SPLATTING_INVALID_MODE|Primitive mode must be POINTS for the '`%2`' kernel. Found `%1` instead.|Error|
+|KHR_GAUSSIAN_SPLATTING_MISSING_ATTRIBUTE|Attribute '`%1`' is required for the '`%2`' kernel.|Error|
 |KHR_LIGHTS_PUNCTUAL_LIGHT_SPOT_ANGLES|outerConeAngle (`%2`) is less than or equal to innerConeAngle (`%1`).|Error|
 |KHR_MATERIALS_ANISOTROPY_ANISOTROPY_TEXTURE_TEXCOORD|Normal and anisotropy textures should use the same texture coords.|Warning|
 |KHR_MATERIALS_CLEARCOAT_CLEARCOAT_NORMAL_TEXTURE_TEXCOORD|Normal and clearcoat normal textures should use the same texture coords.|Warning|
@@ -167,6 +170,8 @@
 |IMAGE_NPOT_DIMENSIONS|Image has non-power-of-two dimensions: `%1`x`%2`.|Information|
 |IMAGE_UNEXPECTED_EOS|Unexpected end of image stream.|Error|
 |IMAGE_UNRECOGNIZED_FORMAT|Image format not recognized.|Warning|
+|KHR_GAUSSIAN_SPLATTING_ROTATION_NON_UNIT|Rotation quaternion at accessor indices `%1`..`%2` is not of unit length: `%3`.|Error|
+|KHR_GAUSSIAN_SPLATTING_SCALE_NEGATIVE|Scale accessor element at index `%1` (component index `%2`) is negative: `%3`.|Error|
 |URI_GLB|URI is used in GLB container.|Information|
 ## GlbError
 | Code | Message | Severity |

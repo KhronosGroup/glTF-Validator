@@ -1,0 +1,45 @@
+{
+    "uri": "test/ext/KHR_gaussian_splatting/data/primitive/unknown_kernel.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.11",
+    "issues": {
+        "numErrors": 0,
+        "numWarnings": 1,
+        "numInfos": 1,
+        "numHints": 0,
+        "messages": [
+            {
+                "code": "UNSUPPORTED_EXTENSION",
+                "message": "Cannot validate an extension as it is not supported by the validator: 'EXT_gaussian_splatting_kernel_customShape'.",
+                "severity": 2,
+                "pointer": "/extensionsUsed/1"
+            },
+            {
+                "code": "VALUE_NOT_IN_LIST",
+                "message": "Invalid value 'customShape'. Valid values are ('ellipse').",
+                "severity": 1,
+                "pointer": "/meshes/0/primitives/0/extensions/KHR_gaussian_splatting/kernel"
+            }
+        ],
+        "truncated": false
+    },
+    "info": {
+        "version": "2.0",
+        "extensionsUsed": [
+            "KHR_gaussian_splatting",
+            "EXT_gaussian_splatting_kernel_customShape"
+        ],
+        "animationCount": 0,
+        "materialCount": 0,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 1,
+        "totalVertexCount": 2,
+        "totalTriangleCount": 0,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 4
+    }
+}

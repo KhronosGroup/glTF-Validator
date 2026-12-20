@@ -1,0 +1,130 @@
+{
+    "asset": {
+        "version": "2.0"
+    },
+    "extensionsUsed": [
+        "KHR_gaussian_splatting"
+    ],
+    "accessors": [
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3",
+            "min": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "max": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC4"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "SCALAR"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3",
+            "min": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "max": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC4"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "SCALAR"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        }
+    ],
+    "meshes": [
+        {
+            "primitives": [
+                {
+                    "attributes": {
+                        "POSITION": 0,
+                        "KHR_gaussian_splatting:ROTATION": 1,
+                        "KHR_gaussian_splatting:SCALE": 2,
+                        "KHR_gaussian_splatting:OPACITY": 3,
+                        "KHR_gaussian_splatting:SH_DEGREE_0_COEF_0": 4
+                    },
+                    "mode": 0,
+                    "extensions": {
+                        "KHR_gaussian_splatting": {}
+                    }
+                },
+                {
+                    "attributes": {
+                        "POSITION": 5,
+                        "KHR_gaussian_splatting:ROTATION": 6,
+                        "KHR_gaussian_splatting:SCALE": 7,
+                        "KHR_gaussian_splatting:OPACITY": 8,
+                        "KHR_gaussian_splatting:SH_DEGREE_0_COEF_0": 9
+                    },
+                    "mode": 0,
+                    "extensions": {
+                        "KHR_gaussian_splatting": {
+                            "kernel": 1,
+                            "colorSpace": true,
+                            "projection": [],
+                            "sortingMethod": {}
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "mesh": 0
+        }
+    ],
+    "scenes": [
+        {
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "scene": 0
+}

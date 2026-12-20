@@ -1,0 +1,142 @@
+{
+    "asset": {
+        "version": "2.0"
+    },
+    "extensionsUsed": [
+        "KHR_gaussian_splatting",
+        "KHR_materials_unlit",
+        "EXT_unknown"
+    ],
+    "accessors": [
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3",
+            "min": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "max": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC4"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "SCALAR"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        },
+        {
+            "componentType": 5126,
+            "count": 2,
+            "type": "VEC3"
+        }
+    ],
+    "meshes": [
+        {
+            "primitives": [
+                {
+                    "attributes": {
+                        "POSITION": 0,
+                        "KHR_gaussian_splatting:ROTATION": 1,
+                        "KHR_gaussian_splatting:SCALE": 2,
+                        "KHR_gaussian_splatting:OPACITY": 3,
+                        "KHR_gaussian_splatting:SH_DEGREE_0_COEF_0": 4,
+                        "KHR_gaussian_splatting:UNDEFINED": 5,
+                        "KHR_gaussian_splatting:SH_DEGREE_4_COEF_0": 6,
+                        "KHR_gaussian_splatting:SH_DEGREE_1_COEF_3": 7,
+                        "KHR_gaussian_splatting:SH_DEGREE_01_COEF_0": 8,
+                        "KHR_gaussian_splatting:": 9,
+                        "KHR_gaussian_splatting:_APPLICATION_SPECIFIC": 10,
+                        "EXT_undeclared:ATTRIBUTE": 11,
+                        "EXT_unknown:ATTRIBUTE": 12,
+                        "KHR_materials_unlit:ATTRIBUTE": 13,
+                        ":ATTRIBUTE": 14
+                    },
+                    "mode": 0,
+                    "extensions": {
+                        "KHR_gaussian_splatting": {
+                            "kernel": "ellipse",
+                            "colorSpace": "srgb_rec709_display"
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "mesh": 0
+        }
+    ],
+    "scenes": [
+        {
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "scene": 0
+}
