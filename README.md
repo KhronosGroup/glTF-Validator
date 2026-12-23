@@ -72,7 +72,7 @@ If <input> is a directory, validation reports will be recursively created for ea
 
 Validation log will be printed to stderr.
 
-Shell return code will be non-zero if at least one error was found.
+Shell return code will be non-zero if validation finds an error or a file cannot be processed.
 -o, --[no-]stdout                Print JSON report to stdout instead of writing it to a file. This option cannot be used with directory input.
 -r, --[no-]validate-resources    Validate contents of embedded and/or referenced resources (buffers, images).
                                  (defaults to on)

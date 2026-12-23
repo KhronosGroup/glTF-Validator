@@ -242,7 +242,7 @@ Future<void> run(List<String> args) async {
           'created for each *.gltf or *.glb asset.\n\n'
           'Validation log will be printed to stderr.\n\n'
           'Shell return code will be non-zero '
-          'if at least one error was found.\n')
+          'if validation finds an error or a file cannot be processed.\n')
       ..writeln(parser.usage);
     exitCode = kErrorCode;
     return;
@@ -335,7 +335,7 @@ Future<bool> _processFileZoned(ValidationTask task) {
   }, (Object error, StackTrace stackTrace) {
     errPipe.write('${task.filename} '
         'caused an uncaught runtime error:\n$error\n$stackTrace\n');
-    resultCompleter.complete(false);
+    resultCompleter.complete(true);
   });
   return resultCompleter.future;
 }
@@ -344,7 +344,7 @@ Future<bool> _processFile(ValidationTask task) async {
   final file = File(task.filename);
   if (file.statSync().type != FileSystemEntityType.file) {
     errPipe.write('${task.filename} cannot be loaded - check permissions.\n\n');
-    return false;
+    return true;
   }
 
   final opts = task.validatorOptions;
